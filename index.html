@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<meta name="theme-color" content="#06060b">
+<meta name="description" content="Digital Architect — разрабатываю сайты, AI-продукты и web-приложения. 15+ проектов.">
+<meta property="og:title" content="Кирилл Рыбин — Digital Architect">
+<meta property="og:description" content="Превращаю идеи в готовые digital-продукты. Full-stack, AI, automation.">
+<meta property="og:type" content="website">
+<meta name="keywords" content="web developer, AI developer, full-stack, portfolio, digital architect">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2314141a'/><text x='50' y='68' font-size='52' font-weight='800' fill='%23818cf8' text-anchor='middle'>K</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<title>Кирилл Рыбин — Digital Architect</title>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Кирилл Рыбин","jobTitle":"Digital Architect / Full-stack Developer","telephone":"+70680772069","email":"rybinkg22@gmail.com"}
+</script>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px;-webkit-text-size-adjust:100%;-webkit-overflow-scrolling:touch;overflow-x:hidden}
+body{background:linear-gradient(135deg,var(--bg-base),var(--bg-mid1),var(--bg-mid2),var(--bg-end));color:var(--text-primary);font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;transition:background .6s ease,color .6s ease;min-height:100vh;min-height:100dvh}
+@supports(padding:env(safe-area-inset-top)){body{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom);padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{border:none;cursor:pointer;font-family:inherit;background:none;color:inherit}
+ul{list-style:none}
+::selection{background:rgba(108,92,231,.35);color:#fff}
+::-moz-selection{background:rgba(108,92,231,.35);color:#fff}
+
+/* ===== THEME: Dark Premium / Light Soft ===== */
+:root,[data-theme="dark"]{
+  --bg-base:#08080e;
+  --bg-mid1:#0b0814;
+  --bg-mid2:#0a0a12;
+  --bg-end:#0c0814;
+  --bg-surface:#0e0e18;
+  --bg-card:rgba(16,16,30,.45);
+  --bg-card-hover:rgba(108,92,231,.06);
+  --text-primary:#eaeaef;
+  --text-secondary:#9090b4;
+  --text-muted:#58587a;
+  --accent-1:#6c5ce7;
+  --accent-1-rgb:108,92,231;
+  --accent-2:#a855f7;
+  --accent-2-rgb:168,85,247;
+  --accent-3:#3b82f6;
+  --green:#22c55e;
+  --green-rgb:34,197,94;
+  --border:rgba(108,92,231,.12);
+  --border-hover:rgba(108,92,231,.25);
+  --glow:rgba(108,92,231,.2);
+  --glow-strong:rgba(108,92,231,.35);
+  --hero-glow:radial-gradient(ellipse 700px 400px at 50% -15%,rgba(108,92,231,.1),transparent);
+  --card-shadow:0 8px 40px rgba(0,0,0,.35);
+  --nav-bg:rgba(8,8,14,.88);
+  --input-bg:rgba(16,16,30,.55);
+  --input-border:rgba(108,92,231,.12);
+  --input-focus:rgba(108,92,231,.15);
+  --toggle-bg:rgba(108,92,231,.1);
+  --radius:18px;
+  /* Particle system — dark: glowing purple stars */
+  --particle-color-1:168,85,247;
+  --particle-color-2:108,92,231;
+  --particle-color-3:139,92,246;
+  --particle-color-4:192,132,252;
+  --particle-base-opacity:1;
+  --particle-bright-opacity:1;
+  --particle-connection-alpha:0.3;
+  --particle-vignette:radial-gradient(ellipse at center, transparent 35%, rgba(8,8,14,0.35) 100%);
+  --particle-grid:linear-gradient(rgba(108,92,231,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(108,92,231,0.04) 1px, transparent 1px);
+  /* Background orbs */
+  --orb-1-bg:#6c5ce7;
+  --orb-2-bg:#a855f7;
+  --orb-3-bg:#7c3aed;
+  --orb-4-bg:#3b82f6;
+  --orb-1-opacity:0.05;
+  --orb-2-opacity:0.045;
+  --orb-3-opacity:0.03;
+  --orb-4-opacity:0.025;
+  --orb-ring:rgba(168,85,247,0.04);
+}
+[data-theme="light"]{
+  --bg-base:#f2f0ed;
+  --bg-mid1:#efeaf0;
+  --bg-mid2:#f0edeb;
+  --bg-end:#ece8ee;
+  --bg-surface:#eae7e2;
+  --bg-card:rgba(255,255,255,.72);
+  --bg-card-hover:rgba(108,92,231,.03);
+  --text-primary:#2a2730;
+  --text-secondary:#6b6580;
+  --text-muted:#9990aa;
+  --accent-1:#6c5ce7;
+  --accent-1-rgb:108,92,231;
+  --accent-2:#a855f7;
+  --accent-2-rgb:168,85,247;
+  --accent-3:#4f46e5;
+  --green:#16a34a;
+  --green-rgb:22,163,74;
+  --border:rgba(108,92,231,.08);
+  --border-hover:rgba(108,92,231,.2);
+  --glow:rgba(108,92,231,.08);
+  --glow-strong:rgba(108,92,231,.15);
+  --hero-glow:radial-gradient(ellipse 700px 400px at 50% -15%,rgba(108,92,231,.04),transparent);
+  --card-shadow:0 4px 24px rgba(0,0,0,.04);
+  --nav-bg:rgba(242,240,237,.9);
+  --input-bg:rgba(255,255,255,.65);
+  --input-border:rgba(108,92,231,.1);
+  --input-focus:rgba(108,92,231,.08);
+  --toggle-bg:rgba(108,92,231,.05);
+  --radius:18px;
+  /* Particle system — light: soft decorative sparkles */
+  --particle-color-1:108,92,231;
+  --particle-color-2:168,85,247;
+  --particle-color-3:139,92,246;
+  --particle-color-4:192,132,252;
+  --particle-base-opacity:0.6;
+  --particle-bright-opacity:0.8;
+  --particle-connection-alpha:0.12;
+  --particle-vignette:radial-gradient(ellipse at center, transparent 45%, rgba(242,240,237,0.35) 100%);
+  --particle-grid:none;
+  /* Background orbs */
+  --orb-1-bg:#6c5ce7;
+  --orb-2-bg:#a855f7;
+  --orb-3-bg:#8b5cf6;
+  --orb-4-bg:#6366f1;
+  --orb-1-opacity:0.06;
+  --orb-2-opacity:0.055;
+  --orb-3-opacity:0.04;
+  --orb-4-opacity:0.03;
+  --orb-ring:rgba(108,92,231,0.03);
+}
+
+/* ===== DECORATIVE ===== */
+#particles-canvas{position:fixed;inset:0;z-index:0;pointer-events:none}
+#cursor-glow{position:fixed;width:20px;height:20px;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);border:1px solid rgba(108,92,231,.35);background:rgba(108,92,231,.04);box-shadow:0 0 8px rgba(108,92,231,.08);transition:width .3s,height .3s,border-color .3s,box-shadow .3s;will-change:transform,left,top}
+#cursor-glow.hover{width:32px;height:32px;border-color:rgba(168,85,247,.55);background:rgba(168,85,247,.06);box-shadow:0 0 16px rgba(168,85,247,.12)}
+[data-theme="light"] #cursor-glow{border-color:rgba(108,92,231,.25);background:rgba(108,92,231,.03)}
+[data-theme="light"] #cursor-glow.hover{border-color:rgba(168,85,247,.4)}
+@media(hover:none){#cursor-glow{display:none}}
+/* Background Orbs — like psychomatrix */
+.bg-orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.bg-orbs span{position:absolute;border-radius:50%;filter:blur(110px)}
+.bg-orbs .o1{width:420px;height:420px;background:var(--orb-1-bg);opacity:var(--orb-1-opacity);top:-120px;left:-80px;animation:orbFloat 7s ease-in-out infinite}
+.bg-orbs .o2{width:360px;height:360px;background:var(--orb-2-bg);opacity:var(--orb-2-opacity);bottom:-100px;right:-60px;animation:orbFloatD 9s ease-in-out 2s infinite}
+.bg-orbs .o3{width:300px;height:300px;background:var(--orb-3-bg);opacity:var(--orb-3-opacity);top:40%;left:50%;transform:translate(-50%,-50%);animation:orbFloatS 11s ease-in-out 4s infinite}
+.bg-orbs .o4{width:200px;height:200px;background:var(--orb-4-bg);opacity:var(--orb-4-opacity);bottom:30%;left:20%;animation:orbFloat 8s ease-in-out 1s infinite}
+/* Black hole — gravitational singularity with purple accretion disk */
+.black-hole{position:fixed;top:50%;left:50%;width:480px;height:480px;z-index:0;pointer-events:none;transform:translate(-50%,-50%)}
+.black-hole .bh-core{position:absolute;top:50%;left:50%;width:70px;height:70px;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(0,0,0,1) 0%,rgba(5,0,20,1) 25%,rgba(20,10,40,.9) 45%,rgba(108,92,231,.3) 60%,rgba(168,85,247,.15) 75%,transparent 100%);box-shadow:0 0 60px rgba(108,92,231,.12),0 0 120px rgba(108,92,231,.06),0 0 200px rgba(168,85,247,.03)}
+.black-hole .bh-ring{position:absolute;top:50%;left:50%;width:100%;height:100%;border-radius:50%;transform:translate(-50%,-50%);background:conic-gradient(from 0deg,transparent 0deg,rgba(168,85,247,.06) 20deg,rgba(108,92,231,.14) 50deg,rgba(168,85,247,.07) 80deg,rgba(59,130,246,.04) 110deg,transparent 130deg,transparent 220deg,rgba(168,85,247,.04) 240deg,rgba(108,92,231,.08) 270deg,rgba(168,85,247,.05) 300deg,rgba(59,130,246,.03) 330deg,transparent 360deg);animation:bhRotate 18s linear infinite;mask:radial-gradient(circle at center,transparent 22%,#000 23%,#000 40%,transparent 41%);-webkit-mask:radial-gradient(circle at center,transparent 22%,#000 23%,#000 40%,transparent 41%)}
+.black-hole .bh-ring-inner{position:absolute;top:50%;left:50%;width:80%;height:80%;border-radius:50%;transform:translate(-50%,-50%);background:conic-gradient(from 90deg,transparent 0deg,rgba(108,92,231,.08) 45deg,rgba(168,85,247,.04) 90deg,transparent 135deg,transparent 225deg,rgba(168,85,247,.06) 270deg,rgba(108,92,231,.03) 315deg,transparent 360deg);animation:bhRotate 14s linear infinite reverse;mask:radial-gradient(circle at center,transparent 28%,#000 29%,#000 35%,transparent 36%);-webkit-mask:radial-gradient(circle at center,transparent 28%,#000 29%,#000 35%,transparent 36%)}
+.black-hole .bh-glow{position:absolute;top:50%;left:50%;width:280px;height:280px;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(108,92,231,.08) 0%,rgba(168,85,247,.05) 20%,rgba(59,130,246,.02) 45%,transparent 70%);animation:bhPulse 5s ease-in-out infinite}
+.black-hole .bh-lens{position:absolute;top:50%;left:50%;width:120px;height:120px;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(255,255,255,.015) 0%,rgba(168,85,247,.008) 30%,transparent 70%);animation:bhLens 8s ease-in-out infinite}
+@keyframes bhRotate{0%{transform:translate(-50%,-50%)rotate(0deg)}100%{transform:translate(-50%,-50%)rotate(360deg)}}
+@keyframes bhPulse{0%,100%{opacity:.5;transform:translate(-50%,-50%)scale(1)}50%{opacity:1;transform:translate(-50%,-50%)scale(1.06)}}
+@keyframes bhLens{0%,100%{opacity:.3;transform:translate(-50%,-50%)scale(1)}50%{opacity:.7;transform:translate(-50%,-50%)scale(1.15)}}
+@keyframes orbFloat{0%,100%{transform:translateY(0)scale(1)}50%{transform:translateY(-18px)scale(1.03)}}
+@keyframes orbFloatD{0%,100%{transform:translateY(0)scale(1)}50%{transform:translateY(-18px)scale(1.03)}}
+@keyframes orbFloatS{0%,100%{transform:translate(-50%,-50%)translateY(0)scale(1)}50%{transform:translate(-50%,-50%)translateY(-18px)scale(1.03)}}
+@keyframes ringSpin{0%{transform:translate(-50%,-50%)rotate(0deg)}100%{transform:translate(-50%,-50%)rotate(360deg)}}
+.vignette{position:fixed;inset:0;z-index:1;pointer-events:none;background:var(--particle-vignette);transition:background .4s}
+.grid-overlay{position:fixed;inset:0;z-index:1;pointer-events:none;background-image:var(--particle-grid);background-size:70px 70px;transition:background-image .4s}
+.scan-line{position:fixed;top:0;left:0;right:0;height:1px;z-index:2;pointer-events:none;background:linear-gradient(90deg,transparent 10%,rgba(108,92,231,.04) 50%,transparent 90%);opacity:0;animation:scanLine 6s ease-in-out infinite}
+@keyframes scanLine{0%{top:-1px;opacity:0}8%{opacity:1}92%{opacity:1}100%{top:100%;opacity:0}}
+@media(max-width:768px){.bg-orbs span{filter:blur(70px)}.bg-orbs .o1{width:300px;height:300px}.bg-orbs .o2{width:250px;height:250px}.bg-orbs .o3,.bg-orbs .o4{display:none}.black-hole{display:none}}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes pulseGlow{0%,100%{opacity:.6}50%{opacity:1}}
+@keyframes scaleIn{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+@keyframes twinkle{0%,100%{opacity:.3}50%{opacity:1}}
+
+/* ===== NAVBAR ===== */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:0 2rem;height:64px;transition:all .5s cubic-bezier(.22,1,.36,1);background:transparent}
+@supports(padding:env(safe-area-inset-top)){nav{padding-left:calc(env(safe-area-inset-left) + 2rem);padding-right:calc(env(safe-area-inset-right) + 2rem)}}
+nav.scrolled{background:var(--nav-bg);backdrop-filter:blur(28px)saturate(1.4);-webkit-backdrop-filter:blur(28px)saturate(1.4);border-bottom:1px solid var(--border);box-shadow:0 4px 30px rgba(0,0,0,.25)}
+.nav-logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1rem;letter-spacing:-.02em;flex-shrink:0}
+.nav-logo .logo-icon{width:30px;height:30px;background:linear-gradient(135deg,var(--accent-1),var(--accent-2));border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:900;flex-shrink:0;color:#fff;transition:transform .3s,box-shadow .3s;position:relative}
+.nav-logo:hover .logo-icon{transform:scale(1.05);box-shadow:0 0 20px rgba(108,92,231,.2)}
+.nav-center{display:flex;align-items:center;gap:2rem}
+.nav-links{display:flex;gap:1.5rem;align-items:center}
+.nav-links a{color:var(--text-secondary);font-size:.8rem;font-weight:500;transition:color .3s;position:relative;padding:2px 0}
+.nav-links a::after{content:'';position:absolute;bottom:-3px;left:0;width:0;height:1.5px;background:var(--accent-1);transition:width .3s ease;border-radius:1px}
+.nav-links a:hover{color:var(--text-primary)}
+.nav-links a:hover::after{width:100%}
+.nav-controls{display:flex;gap:.4rem}
+.nav-controls button{width:34px;height:34px;border-radius:8px;background:var(--toggle-bg);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:.9rem;transition:all .3s;color:var(--text-secondary);-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.nav-controls button:hover{background:var(--bg-card-hover);border-color:var(--border-hover);color:var(--text-primary)}
+#langToggle{font-size:.6rem;font-weight:700;letter-spacing:.04em;width:auto;padding:0 .55rem}
+.nav-toggle{display:none;width:44px;height:44px;background:var(--toggle-bg);border-radius:9px;position:relative;z-index:101;-webkit-tap-highlight-color:transparent;touch-action:manipulation;margin-right:-5px}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--text-primary);border-radius:2px;margin:5px auto;transition:all .4s cubic-bezier(.22,1,.36,1)}
+.nav-toggle.active span:nth-child(1){transform:rotate(45deg)translate(4.5px,4.5px)}
+.nav-toggle.active span:nth-child(2){opacity:0}
+.nav-toggle.active span:nth-child(3){transform:rotate(-45deg)translate(4.5px,-4.5px)}
+@media(max-width:820px){
+  .nav-toggle{display:block}
+  .nav-center{position:fixed;top:0;right:-100%;width:min(350px,80vw);height:100vh;height:100dvh;background:var(--nav-bg);backdrop-filter:blur(28px);flex-direction:column;justify-content:center;gap:0;padding:6rem 2.5rem;transition:right .4s cubic-bezier(.22,1,.36,1);border-left:1px solid var(--border);z-index:99}
+  .nav-center.open{right:0}
+  .nav-links{flex-direction:column;gap:0;width:100%}
+  .nav-links a{display:block;font-size:1.05rem;padding:1rem 0;border-bottom:1px solid rgba(99,102,241,.05);width:100%;min-height:44px}
+  .nav-links a::after{display:none}
+  .nav-controls{margin-top:1.5rem;gap:.5rem;align-self:flex-start}
+  .nav-controls button{width:44px;height:44px;font-size:1.05rem}
+  #langToggle{font-size:.75rem;width:auto;padding:0 .75rem}
+  .nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:98;opacity:0;pointer-events:none;transition:opacity .4s}
+  .nav-overlay.open{opacity:1;pointer-events:auto}
+}
+
+/* ===== SECTIONS ===== */
+section{position:relative;z-index:1;padding:6rem 2rem;max-width:1200px;margin:0 auto}
+.section-label{display:inline-flex;align-items:center;gap:.4rem;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--accent-2);background:rgba(var(--accent-2-rgb),.08);padding:.3rem .9rem;border-radius:999px;margin-bottom:1.2rem;border:1px solid rgba(var(--accent-2-rgb),.12)}
+.section-header{margin-bottom:3rem}
+section h2{font-size:clamp(1.6rem,4.5vw,3rem);font-weight:800;line-height:1.12;margin-bottom:.7rem;letter-spacing:-.02em;background:linear-gradient(135deg,#fff 30%,var(--accent-2) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.section-subtitle{font-size:1rem;color:var(--text-secondary);max-width:680px;margin-bottom:1.5rem;line-height:1.7}
+@media(max-width:600px){section{padding:4rem 1rem}.hero-desc{font-size:.85rem;padding:0 .3rem}}
+
+/* ===== HERO ===== */
+#hero{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding-top:calc(64px + 1rem)}
+#hero::before{content:'';position:absolute;inset:0;pointer-events:none;background:var(--hero-glow);z-index:-1}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,rgba(var(--accent-1-rgb),.1),rgba(var(--accent-1-rgb),.04));border:1px solid rgba(var(--accent-1-rgb),.12);padding:.25rem .9rem .25rem .6rem;border-radius:999px;font-size:.68rem;font-weight:600;color:var(--accent-2);margin-bottom:1.5rem;animation:fadeUp .8s ease-out}
+.hero-badge .dot{width:6px;height:6px;border-radius:50%;background:var(--green);animation:pulseDot 2.2s ease-in-out infinite;box-shadow:0 0 12px rgba(var(--green-rgb),.5);flex-shrink:0}
+@keyframes pulseDot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.75)}}
+#hero h1{font-size:clamp(1.8rem,6.5vw,4rem);font-weight:900;line-height:1.05;letter-spacing:-.03em;animation:fadeUp .8s ease-out .1s both}
+#hero h1 .gradient{background:linear-gradient(135deg,var(--accent-1),var(--accent-2),var(--accent-3),var(--accent-2),var(--accent-1));background-size:400% 400%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:gradientShift 10s ease-in-out infinite;display:inline-block}
+.hero-desc{font-size:clamp(.85rem,1.5vw,1.1rem);color:var(--text-secondary);max-width:620px;margin:.8rem auto 0;line-height:1.7;animation:fadeUp .8s ease-out .2s both}
+.hero-stats{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;margin:1.2rem 0 1.8rem;animation:fadeUp .8s ease-out .25s both}
+.hero-stat{display:flex;align-items:center;gap:.35rem;background:var(--bg-card);border:1px solid var(--border);padding:.35rem .8rem;border-radius:999px;font-size:.65rem;color:var(--text-secondary);backdrop-filter:blur(12px);transition:all .3s}
+.hero-stat:hover{transform:translateY(-2px);border-color:var(--accent-1)}
+.hero-stat .num{font-weight:800;background:linear-gradient(135deg,var(--accent-1),var(--accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:center;animation:fadeUp .8s ease-out .35s both}
+.hero-trust{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem 1.6rem;margin-top:1.2rem;font-size:.68rem;color:var(--text-muted);animation:fadeUp .8s ease-out .4s both}
+.hero-trust span{display:flex;align-items:center;gap:.3rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:.75rem 1.5rem;border-radius:999px;font-weight:600;font-size:.82rem;transition:all .35s cubic-bezier(.22,1,.36,1);white-space:nowrap;-webkit-tap-highlight-color:transparent;touch-action:manipulation;position:relative;overflow:hidden}
+.btn::after{content:'';position:absolute;inset:0;background:rgba(255,255,255,.06);opacity:0;transition:opacity .35s}
+.btn:hover::after{opacity:1}
+.btn-primary{background:linear-gradient(135deg,var(--accent-1),var(--accent-2));color:#fff;box-shadow:0 4px 24px var(--glow)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 8px 40px var(--glow-strong)}
+.btn-secondary{background:var(--bg-card);color:var(--text-primary);border:1px solid var(--border);backdrop-filter:blur(12px)}
+.btn-secondary:hover{border-color:var(--accent-1);background:var(--bg-card-hover);transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,0,0,.15)}
+.hero-scroll{margin-top:2rem;display:flex;flex-direction:column;align-items:center;gap:.3rem;color:var(--text-muted);font-size:.6rem;letter-spacing:.06em;animation:fadeUp .8s ease-out .5s both}
+@media(max-width:600px){.hero-scroll{display:none}}
+.scroll-ind{width:16px;height:26px;border:2px solid var(--text-muted);border-radius:8px;position:relative}
+.scroll-ind::after{content:'';position:absolute;top:4px;left:50%;transform:translateX(-50%);width:2px;height:5px;background:var(--accent-1);border-radius:2px;animation:scrollAnim 2s ease-in-out infinite}
+@keyframes scrollAnim{0%{transform:translateX(-50%)translateY(0);opacity:1}75%{transform:translateX(-50%)translateY(10px);opacity:0}100%{transform:translateX(-50%)translateY(0);opacity:1}}
+
+/* ===== PROBLEMS ===== */
+.problems-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem}
+.prob-card{background:var(--bg-card);backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:16px;padding:1.6rem;transition:all .5s cubic-bezier(.22,1,.36,1);position:relative;overflow:hidden}
+.prob-card::before{content:'';position:absolute;inset:0;border-radius:16px;padding:1px;background:linear-gradient(135deg,rgba(108,92,231,.15),rgba(168,85,247,.05),rgba(59,130,246,.08));-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:exclude;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;opacity:0;transition:opacity .5s;pointer-events:none}
+.prob-card:hover{transform:translateY(-4px)scale(1.01);border-color:var(--border-hover);box-shadow:0 20px 50px rgba(0,0,0,.3),0 0 40px rgba(108,92,231,.06)}
+.prob-card:hover::before{opacity:1}
+.prob-card .pc-icon{width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1rem;margin-bottom:.8rem;background:linear-gradient(135deg,rgba(var(--accent-1-rgb),.08),rgba(var(--accent-1-rgb),.03));border:1px solid rgba(var(--accent-1-rgb),.05)}
+.prob-card h3{font-size:.95rem;font-weight:700;margin-bottom:.25rem}
+.prob-card .prob-solution{font-size:.78rem;color:var(--green);margin-bottom:.25rem;font-weight:600}
+.prob-card p{font-size:.8rem;color:var(--text-secondary);line-height:1.6}
+
+/* ===== VALUE ===== */
+.value-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.8rem}
+.val-card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:1.3rem;text-align:center;transition:all .4s cubic-bezier(.22,1,.36,1);backdrop-filter:blur(12px);position:relative;overflow:hidden}
+.val-card::before{content:'';position:absolute;inset:0;border-radius:12px;padding:1px;background:linear-gradient(135deg,rgba(108,92,231,.15),rgba(168,85,247,.05),rgba(59,130,246,.08));-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:exclude;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;opacity:0;transition:opacity .4s;pointer-events:none}
+.val-card:hover{transform:translateY(-3px);border-color:var(--border-hover);box-shadow:0 14px 40px rgba(0,0,0,.25),0 0 30px rgba(108,92,231,.04)}
+.val-card:hover::before{opacity:1}
+.val-card .vc-icon{width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;margin:0 auto .7rem;background:linear-gradient(135deg,rgba(var(--accent-1-rgb),.08),rgba(var(--accent-1-rgb),.03))}
+.val-card h3{font-size:.85rem;font-weight:700;margin-bottom:.15rem}
+.val-card p{font-size:.75rem;color:var(--text-secondary);line-height:1.5}
+
+/* ===== STATS STRIP ===== */
+.stats-strip{position:relative;z-index:1;padding:2rem 2rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:18px;padding:2rem 2.5rem;backdrop-filter:blur(12px);max-width:1200px;margin:0 auto;position:relative;overflow:hidden}
+.stats-grid::before{content:'';position:absolute;inset:0;border-radius:18px;padding:1px;background:linear-gradient(135deg,rgba(108,92,231,.12),rgba(168,85,247,.04),transparent);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:exclude;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;pointer-events:none}
+.stats-grid::after{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:conic-gradient(from 0deg,transparent,rgba(108,92,231,.02),transparent,rgba(168,85,247,.02),transparent);animation:statBorder 12s linear infinite;pointer-events:none;z-index:0}
+@keyframes statBorder{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+.stat-item{text-align:center;position:relative;z-index:1}
+.stat-num{font-size:clamp(1.6rem,3.5vw,2.6rem);font-weight:900;background:linear-gradient(135deg,var(--accent-1),var(--accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1}
+.stat-label{font-size:.65rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:.08em;margin-top:.3rem}
+@media(max-width:700px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:.8rem;padding:1.5rem}}
+
+/* ===== PROJECTS ===== */
+.projects-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+@media(max-width:768px){.projects-grid{grid-template-columns:1fr}}
+.proj-card{border-radius:18px;overflow:hidden;background:var(--bg-card);border:1px solid var(--border);transition:all .5s cubic-bezier(.22,1,.36,1);backdrop-filter:blur(12px);position:relative}
+.proj-card::before{content:'';position:absolute;inset:0;border-radius:18px;padding:1px;background:linear-gradient(135deg,rgba(108,92,231,.15),rgba(168,85,247,.05),rgba(59,130,246,.08));-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:exclude;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;opacity:0;transition:opacity .5s;pointer-events:none;z-index:1}
+.proj-card:hover{transform:translateY(-5px);border-color:var(--border-hover);box-shadow:0 20px 60px rgba(0,0,0,.3),0 0 50px rgba(108,92,231,.06)}
+.proj-card:hover::before{opacity:1}
+.proj-preview{height:180px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;z-index:2}
+.proj-preview .preview-bg{position:absolute;inset:0;opacity:.1}
+.proj-preview .preview-content{position:relative;z-index:1;text-align:center}
+.proj-preview .preview-icon{font-size:2.5rem}
+.proj-body{padding:1.5rem;position:relative;z-index:2}
+.proj-body .proj-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.6rem}
+.proj-body .proj-tag{font-size:.55rem;font-weight:600;padding:.2rem .5rem;border-radius:999px;background:rgba(var(--accent-1-rgb),.06);color:var(--accent-2);border:1px solid rgba(var(--accent-1-rgb),.06);text-transform:uppercase;letter-spacing:.04em}
+.proj-body h3{font-size:1.1rem;font-weight:800;margin-bottom:.3rem}
+.proj-body .proj-desc{font-size:.8rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.8rem}
+.proj-body .proj-results{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.8rem}
+.proj-body .proj-result{font-size:.7rem;color:var(--green);display:flex;align-items:center;gap:.3rem}
+.proj-body .btn{font-size:.75rem;padding:.55rem 1.1rem}
+
+/* ===== WHY ME ===== */
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}
+@media(max-width:1024px){.why-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:500px){.why-grid{grid-template-columns:1fr}}
+.why-card{background:var(--bg-card);border:1px solid var(--border);border-radius:14px;padding:1.3rem;transition:all .4s cubic-bezier(.22,1,.36,1);backdrop-filter:blur(12px);position:relative;overflow:hidden}
+.why-card::before{content:'';position:absolute;inset:0;border-radius:14px;padding:1px;background:linear-gradient(135deg,rgba(108,92,231,.15),rgba(168,85,247,.05),rgba(59,130,246,.08));-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:exclude;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;opacity:0;transition:opacity .4s;pointer-events:none}
+.why-card:hover{transform:translateY(-4px);border-color:var(--border-hover);box-shadow:0 16px 48px rgba(0,0,0,.25),0 0 30px rgba(108,92,231,.04)}
+.why-card:hover::before{opacity:1}
+.why-card .wc-icon{width:32px;height:32px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:.9rem;margin-bottom:.7rem;background:linear-gradient(135deg,rgba(var(--accent-1-rgb),.08),rgba(var(--accent-1-rgb),.03))}
+.why-card h3{font-size:.88rem;font-weight:700;margin-bottom:.25rem}
+.why-card p{font-size:.78rem;color:var(--text-secondary);line-height:1.55}
+
+/* ===== PROCESS ===== */
+.process-timeline{max-width:680px}
+.process-step{display:flex;gap:1rem;padding:1rem 0 1rem 1.8rem;border-left:2px solid var(--border);position:relative;transition:all .4s}
+.process-step:hover{border-color:var(--accent-1)}
+.process-step::before{content:'';position:absolute;left:-5px;top:1.2rem;width:8px;height:8px;border-radius:50%;background:var(--bg-card);border:2px solid var(--border);transition:all .4s}
+.process-step:hover::before{background:var(--accent-1);border-color:var(--accent-1);box-shadow:0 0 16px var(--glow)}
+.process-step:last-child{border-left:2px solid transparent}
+.ps-num{flex-shrink:0;width:26px;height:26px;border-radius:6px;background:linear-gradient(135deg,var(--accent-1),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.7rem;color:#fff}
+.ps-content{flex:1}
+.ps-content h4{font-size:.85rem;font-weight:700;margin-bottom:.1rem}
+.ps-content p{font-size:.78rem;color:var(--text-secondary);line-height:1.5}
+
+/* ===== FAQ ===== */
+.faq-list{max-width:680px;display:flex;flex-direction:column;gap:.5rem}
+.faq-item{border-radius:12px;border:1px solid var(--border);background:var(--bg-card);backdrop-filter:blur(12px);overflow:hidden;transition:all .4s cubic-bezier(.22,1,.36,1);position:relative}
+.faq-item::before{content:'';position:absolute;inset:0;border-radius:12px;padding:1px;background:linear-gradient(135deg,rgba(108,92,231,.15),rgba(168,85,247,.05),rgba(59,130,246,.08));-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:exclude;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;opacity:0;transition:opacity .4s;pointer-events:none}
+.faq-item.active{border-color:var(--accent-1)}
+.faq-item.active::before,.faq-item:hover::before{opacity:1}
+.faq-q{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.2rem;cursor:pointer;font-size:.85rem;font-weight:600;transition:color .3s;gap:1rem}
+.faq-q .faq-arrow{font-size:.65rem;transition:transform .4s;flex-shrink:0;color:var(--text-muted)}
+.faq-item.active .faq-q .faq-arrow{transform:rotate(180deg)}
+  .faq-a{padding:0 1.2rem 1rem;font-size:.78rem;color:var(--text-secondary);line-height:1.7;max-height:0;overflow:hidden;opacity:0;transition:max-height .4s cubic-bezier(.22,1,.36,1),opacity .35s ease-out,padding .3s ease-out}
+  .faq-item.active .faq-a{max-height:500px;opacity:1}
+@keyframes fadeIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+
+/* ===== CONTACT ===== */
+#contact{text-align:center}
+#contact .section-header{margin-bottom:1.5rem}
+.contact-card{max-width:520px;margin:0 auto;background:var(--bg-card);border:1px solid var(--border);border-radius:18px;padding:2rem;backdrop-filter:blur(12px);position:relative;overflow:hidden}
+.contact-card::before{content:'';position:absolute;inset:0;border-radius:18px;padding:1px;background:linear-gradient(135deg,rgba(108,92,231,.15),rgba(168,85,247,.05),rgba(59,130,246,.08));-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:exclude;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;pointer-events:none}
+.contact-avatar{width:72px;height:72px;border-radius:50%;margin:0 auto 1rem;overflow:hidden;border:2.5px solid var(--accent-1);box-shadow:0 0 35px var(--glow)}
+.contact-avatar img{width:100%;height:100%;object-fit:cover}
+.contact-name{font-size:1.05rem;font-weight:800;margin-bottom:.15rem}
+.contact-role{font-size:.75rem;color:var(--text-secondary);margin-bottom:.25rem}
+.contact-status{display:inline-flex;align-items:center;gap:.3rem;font-size:.65rem;color:var(--green);margin-bottom:1.2rem}
+.contact-status .dot{width:5px;height:5px;border-radius:50%;background:var(--green);box-shadow:0 0 8px rgba(var(--green-rgb),.5);animation:pulseDot 2.2s ease-in-out infinite}
+.contact-form{display:flex;flex-direction:column;gap:.7rem;margin-bottom:1.2rem}
+.contact-form .form-row{display:flex;gap:.7rem}
+.contact-form .form-row>*{flex:1}
+.contact-form input,.contact-form textarea{width:100%;padding:.75rem 1rem;border-radius:10px;background:var(--input-bg);border:1px solid var(--input-border);color:var(--text-primary);font-size:.8rem;font-family:inherit;transition:border-color .3s,box-shadow .3s,background .3s}
+.contact-form input:hover,.contact-form textarea:hover{border-color:rgba(var(--accent-1-rgb),.2)}
+.contact-form input:focus,.contact-form textarea:focus{outline:none;border-color:var(--accent-1);box-shadow:0 0 0 3px var(--input-focus),0 0 20px rgba(108,92,231,.04);background:rgba(var(--accent-1-rgb),.02)}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:var(--text-muted)}
+.contact-form textarea{resize:vertical;min-height:80px}
+.contact-form .btn{width:100%}
+.contact-links{display:flex;justify-content:center;gap:.7rem;flex-wrap:wrap}
+.contact-link{display:flex;align-items:center;gap:.35rem;padding:.45rem .9rem;border-radius:999px;font-size:.73rem;color:var(--text-secondary);border:1px solid var(--border);transition:all .3s}
+.contact-link:hover{border-color:var(--accent-1);color:var(--text-primary)}
+
+/* ===== FOOTER ===== */
+footer{position:relative;z-index:1;text-align:center;padding:1.5rem;border-top:1px solid var(--border);color:var(--text-muted);font-size:.68rem;margin-top:2rem}
+
+/* ===== REVEAL ===== */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-scale{opacity:0;transform:translateY(20px)scale(.97);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}
+.reveal-scale.visible{opacity:1;transform:translateY(0)scale(1)}
+.reveal-d1{transition-delay:.05s}
+.reveal-d2{transition-delay:.1s}
+.reveal-d3{transition-delay:.15s}
+.reveal-d4{transition-delay:.2s}
+.reveal-d5{transition-delay:.25s}
+.reveal-d6{transition-delay:.3s}
+.reveal-d7{transition-delay:.35s}
+.reveal-d8{transition-delay:.4s}
+.reveal-d9{transition-delay:.45s}
+@keyframes fadeUp{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1024px){.hero-stats{gap:.5rem}.hero-stat{font-size:.6rem;padding:.3rem .65rem}}
+@media(max-width:400px){html{font-size:15px}section{padding:2.5rem .6rem}.btn{width:100%;white-space:normal;text-align:center;padding:.7rem 1.1rem}.contact-form .form-row{flex-direction:column;gap:.7rem}.contact-card{padding:1.3rem}.hero-trust{font-size:.6rem;gap:.5rem .8rem}.faq-q{font-size:.8rem;padding:.85rem 1rem}.value-grid{grid-template-columns:1fr}.problems-grid{grid-template-columns:1fr}}
+@media(max-width:360px){html{font-size:14px}.nav-center{width:85vw;padding:5rem 1.5rem}.stats-grid{grid-template-columns:1fr;gap:.6rem}.process-step{padding:.8rem 0 .8rem 1rem;gap:.7rem}.process-step::before{top:1rem}.ps-content h4{font-size:.8rem}.ps-content p{font-size:.74rem}}
+@media(max-height:500px)and(orientation:landscape){#hero{min-height:auto;padding-top:calc(64px + .5rem);padding-bottom:1.5rem}.hero-scroll{display:none}.hero-stats{display:none}}
+@media(prefers-reduced-motion:reduce){#particles-canvas{display:none}.bg-orbs span{animation:none!important}.black-hole{display:none}.reveal{opacity:1;transform:none}}
+/* touch devices: hover fix */
+@media(hover:none){.prob-card:active{transform:translateY(-2px);border-color:var(--border-hover);box-shadow:0 12px 30px rgba(0,0,0,.2)}.val-card:active,.why-card:active{transform:translateY(-2px)}.proj-card:active{transform:translateY(-3px);border-color:var(--border-hover)}.btn:active{transform:none!important}.contact-link:active{border-color:var(--accent-1)}.prob-card:hover,.val-card:hover,.why-card:hover,.proj-card:hover,.hero-stat:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<div class="bg-orbs">
+  <span class="o1"></span><span class="o2"></span><span class="o3"></span><span class="o4"></span>
+</div>
+<div class="black-hole">
+  <div class="bh-core"></div>
+  <div class="bh-ring"></div>
+  <div class="bh-ring-inner"></div>
+  <div class="bh-glow"></div>
+  <div class="bh-lens"></div>
+</div>
+<div class="vignette"></div>
+<div class="grid-overlay"></div>
+<div class="scan-line"></div>
+<canvas id="particles-canvas"></canvas>
+<div id="cursor-glow"></div>
+
+<!-- ===== NAV ===== -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <span class="logo-icon">K</span>
+    <span data-i18n="nav.logo">Рыбин К.</span>
+  </a>
+  <div class="nav-overlay" id="navOverlay"></div>
+  <div class="nav-center" id="navCenter">
+    <ul class="nav-links">
+      <li><a href="#problems" class="nav-link" data-i18n="nav.problems">Задачи</a></li>
+      <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Проекты</a></li>
+      <li><a href="#why-me" class="nav-link" data-i18n="nav.why">Почему я</a></li>
+      <li><a href="#process" class="nav-link" data-i18n="nav.process">Процесс</a></li>
+      <li><a href="#faq" class="nav-link">FAQ</a></li>
+      <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Контакты</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button id="langToggle" aria-label="Switch language">RU</button>
+      <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+    </div>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-badge"><span class="dot"></span><span data-i18n="hero.badge">Готов заняться реализацией ваших идей</span></div>
+  <h1 data-i18n="hero.title">Превращаю <span class="gradient">идеи</span><br>в digital-продукты, которые зарабатывают</h1>
+  <p class="hero-desc" data-i18n="hero.desc">Разрабатываю сайты, AI-решения и web-приложения с фокусом на ваш результат. Прозрачные сроки, чистая архитектура и поддержка после запуска.</p>
+  <div class="hero-stats">
+    <span class="hero-stat"><span class="num">15+</span> <span data-i18n="hero.stat1">проектов</span></span>
+    <span class="hero-stat"><span class="num">100%</span> <span data-i18n="hero.stat2">клиентов довольны</span></span>
+    <span class="hero-stat"><span class="num">2+</span> <span data-i18n="hero.stat3">года в разработке</span></span>
+    <span class="hero-stat"><span class="num">AI</span> <span data-i18n="hero.stat4">интеграции</span></span>
+  </div>
+  <div class="hero-actions">
+    <a href="#contact" class="btn btn-primary" data-i18n="hero.cta1">Обсудить проект</a>
+    <a href="#projects" class="btn btn-secondary" data-i18n="hero.cta2">Смотреть проекты →</a>
+  </div>
+  <div class="hero-trust">
+    <span>🔥 <span data-i18n="hero.trust1">Современные технологии: React, AI, Node.js</span></span>
+    <span>⚡ <span data-i18n="hero.trust2">MVP за 1–2 недели</span></span>
+    <span>🛡️ <span data-i18n="hero.trust3">Поддержка после запуска</span></span>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-ind"></div>
+    <span data-i18n="hero.scroll">Листайте</span>
+  </div>
+</section>
+
+<!-- ===== PROBLEMS ===== -->
+<section id="problems">
+  <div class="section-header reveal">
+    <span class="section-label reveal-d1" data-i18n="problems.label">Задачи</span>
+    <h2 class="reveal-d2" data-i18n="problems.title">Какие задачи я решаю</h2>
+    <p class="section-subtitle reveal-d3" data-i18n="problems.subtitle">С какими проблемами ко мне приходят и как я их превращаю в результат</p>
+  </div>
+  <div class="problems-grid">
+    <div class="prob-card reveal reveal-d1">
+      <div class="pc-icon">📉</div>
+      <h3 data-i18n="problems.p1.title">Сайт не приносит заявки</h3>
+      <div class="prob-solution" data-i18n="problems.p1.sol">Решение:</div>
+      <p data-i18n="problems.p1.desc">Проектирую интерфейсы с фокусом на конверсию. Анализирую поведение пользователей, внедряю CTA-стратегии — каждый элемент ведёт к цели.</p>
+    </div>
+    <div class="prob-card reveal reveal-d2">
+      <div class="pc-icon">⚙️</div>
+      <h3 data-i18n="problems.p2.title">Бизнес тонет в рутине</h3>
+      <div class="prob-solution" data-i18n="problems.p2.sol">Решение:</div>
+      <p data-i18n="problems.p2.desc">Автоматизирую процессы: чат-боты, AI-агенты, CRM-интеграции, умные воронки. Меньше рутины — больше продаж.</p>
+    </div>
+    <div class="prob-card reveal reveal-d3">
+      <div class="pc-icon">🚀</div>
+      <h3 data-i18n="problems.p3.title">Нужен MVP под запуск</h3>
+      <div class="prob-solution" data-i18n="problems.p3.sol">Решение:</div>
+      <p data-i18n="problems.p3.desc">Быстро собираю работающий прототип. Чёткий скоуп, прозрачные сроки. От идеи до первого релиза — дни, не месяцы.</p>
+    </div>
+    <div class="prob-card reveal reveal-d1">
+      <div class="pc-icon">🧠</div>
+      <h3 data-i18n="problems.p4.title">Нужна AI-автоматизация</h3>
+      <div class="prob-solution" data-i18n="problems.p4.sol">Решение:</div>
+      <p data-i18n="problems.p4.desc">Внедряю AI: GPT-интеграции, обработка данных, умный поиск, генерация контента. OpenAI API, LangChain, векторные БД.</p>
+    </div>
+    <div class="prob-card reveal reveal-d2">
+      <div class="pc-icon">🎨</div>
+      <h3 data-i18n="problems.p5.title">Сайт выглядит дёшево</h3>
+      <div class="prob-solution" data-i18n="problems.p5.sol">Решение:</div>
+      <p data-i18n="problems.p5.desc">Создаю премиальный digital-имидж. Кастомный UI/UX, анимации, внимание к деталям. Сайт, который вызывает доверие.</p>
+    </div>
+    <div class="prob-card reveal reveal-d3">
+      <div class="pc-icon">🔧</div>
+      <h3 data-i18n="problems.p6.title">Разработка превращается в хаос</h3>
+      <div class="prob-solution" data-i18n="problems.p6.sol">Решение:</div>
+      <p data-i18n="problems.p6.desc">Системный подход: архитектура → дизайн → разработка → тестирование. Прозрачные этапы, регулярные отчёты, никаких сюрпризов.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VALUE ===== -->
+<section id="value">
+  <div class="section-header reveal">
+    <span class="section-label reveal-d1" data-i18n="value.label">Ценность</span>
+    <h2 class="reveal-d2" data-i18n="value.title">Что вы получаете</h2>
+    <p class="section-subtitle reveal-d3" data-i18n="value.subtitle">Не просто код — готовый инструмент для роста вашего бизнеса</p>
+  </div>
+  <div class="value-grid">
+    <div class="val-card reveal reveal-d1"><div class="vc-icon">✨</div><h3 data-i18n="value.v1.title">Premium UI/UX</h3><p data-i18n="value.v1.desc">Интерфейсы, которые хочется показывать</p></div>
+    <div class="val-card reveal reveal-d1"><div class="vc-icon">⚡</div><h3 data-i18n="value.v2.title">Быстрая загрузка</h3><p data-i18n="value.v2.desc">Оптимизированный код, 90+ PageSpeed</p></div>
+    <div class="val-card reveal reveal-d2"><div class="vc-icon">🔍</div><h3 data-i18n="value.v3.title">SEO-ready</h3><p data-i18n="value.v3.desc">Вас найдут в поиске</p></div>
+    <div class="val-card reveal reveal-d2"><div class="vc-icon">🤖</div><h3 data-i18n="value.v4.title">AI-интеграции</h3><p data-i18n="value.v4.desc">Умные фичи из коробки</p></div>
+    <div class="val-card reveal reveal-d3"><div class="vc-icon">📐</div><h3 data-i18n="value.v5.title">Чистая архитектура</h3><p data-i18n="value.v5.desc">Масштабируется без боли</p></div>
+    <div class="val-card reveal reveal-d3"><div class="vc-icon">🛟</div><h3 data-i18n="value.v6.title">Поддержка 24/7</h3><p data-i18n="value.v6.desc">Всегда на связи после запуска</p></div>
+    <div class="val-card reveal reveal-d4"><div class="vc-icon">📱</div><h3 data-i18n="value.v7.title">Mobile-first</h3><p data-i18n="value.v7.desc">Идеально на любых устройствах</p></div>
+    <div class="val-card reveal reveal-d4"><div class="vc-icon">📊</div><h3 data-i18n="value.v8.title">Прозрачная отчётность</h3><p data-i18n="value.v8.desc">Регулярные апдейты, вы в курсе</p></div>
+  </div>
+</section>
+
+<!-- ===== STATS ===== -->
+<div class="stats-strip reveal">
+  <div class="stats-grid">
+    <div class="stat-item"><div class="stat-num">15+</div><div class="stat-label" data-i18n="stats.s1">завершённых проектов</div></div>
+    <div class="stat-item"><div class="stat-num">100%</div><div class="stat-label" data-i18n="stats.s2">довольных клиентов</div></div>
+    <div class="stat-item"><div class="stat-num">2+</div><div class="stat-label" data-i18n="stats.s3">года в разработке</div></div>
+    <div class="stat-item"><div class="stat-num">∞</div><div class="stat-label" data-i18n="stats.s4">удовольствие от результата</div></div>
+  </div>
+</div>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects">
+  <div class="section-header reveal">
+    <span class="section-label reveal-d1" data-i18n="projects.label">Портфолио</span>
+    <h2 class="reveal-d2" data-i18n="projects.title">Избранные проекты</h2>
+    <p class="section-subtitle reveal-d3" data-i18n="projects.subtitle">Каждый проект — система, решающая конкретную бизнес-задачу</p>
+  </div>
+  <div class="projects-grid">
+    <div class="proj-card reveal reveal-d1">
+      <div class="proj-preview" style="background:linear-gradient(135deg,#0b0b18,#12082a)">
+        <div class="preview-bg" style="background:radial-gradient(circle at 30% 50%,rgba(99,102,241,.12),transparent 60%)"></div>
+        <div class="preview-content"><div class="preview-icon">⚡</div></div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-tags"><span class="proj-tag">AI</span><span class="proj-tag">Архитектура</span><span class="proj-tag">Open Source</span></div>
+        <h3>Easy-Opencode 2.0</h3>
+        <p class="proj-desc" data-i18n="projects.p1.desc">Гибридный пакет из 90+ навыков для AI-разработки. 8 агентов, 9 MCP-серверов, self-installing, Depth=1 guard. Архитектура enterprise-уровня.</p>
+        <div class="proj-results"><span class="proj-result">✓ 90+ навыков</span><span class="proj-result">✓ 75% экономия токенов</span><span class="proj-result">✓ Self-installing</span></div>
+        <a href="https://regulus12qqw2.github.io/Easy-Opencode-2.0/" class="btn btn-secondary" data-i18n="projects.view">Открыть проект →</a>
+      </div>
+    </div>
+    <div class="proj-card reveal reveal-d2">
+      <div class="proj-preview" style="background:linear-gradient(135deg,#FAF5F8,#F2EEF8)">
+        <div class="preview-bg" style="background:radial-gradient(circle at 70% 50%,rgba(200,162,211,.15),transparent 60%)"></div>
+        <div class="preview-content"><div class="preview-icon">🔮</div></div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-tags"><span class="proj-tag">UI/UX</span><span class="proj-tag">Vanilla JS</span><span class="proj-tag">Premium</span></div>
+        <h3 data-i18n="projects.p2.name">Квадрат Пифагора</h3>
+        <p class="proj-desc" data-i18n="projects.p2.desc">Премиальный нумерологический калькулятор с психоматрицей. Кастомный UI/UX, glassmorphism, адаптивность, две темы. Чистый код без зависимостей.</p>
+        <div class="proj-results"><span class="proj-result">✓ Glassmorphism</span><span class="proj-result">✓ Две темы</span><span class="proj-result">✓ Адаптивность</span></div>
+        <a href="https://regulus12qqw2.github.io/psychomatrix/" class="btn btn-secondary" data-i18n="projects.view">Открыть проект →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY ME (8 cards) ===== -->
+<section id="why-me">
+  <div class="section-header reveal">
+    <span class="section-label reveal-d1" data-i18n="why.label">Преимущества</span>
+    <h2 class="reveal-d2" data-i18n="why.title">Почему со мной работают</h2>
+    <p class="section-subtitle reveal-d3" data-i18n="why.subtitle">Не просто разработчик — партнёр, который думает о вашем бизнесе</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card reveal reveal-d1">
+      <div class="wc-icon">🧠</div>
+      <h3 data-i18n="why.w1.title">Мышление архитектора</h3>
+      <p data-i18n="why.w1.desc">Проектирую систему целиком, а не пишу «костыли». Каждая деталь работает на бизнес-результат.</p>
+    </div>
+    <div class="why-card reveal reveal-d1">
+      <div class="wc-icon">🎯</div>
+      <h3 data-i18n="why.w2.title">AI-продуктовый подход</h3>
+      <p data-i18n="why.w2.desc">Совмещаю дизайн, разработку и AI. Создаю продукты уровня целой команды.</p>
+    </div>
+    <div class="why-card reveal reveal-d2">
+      <div class="wc-icon">⚡</div>
+      <h3 data-i18n="why.w3.title">Быстрый MVP</h3>
+      <p data-i18n="why.w3.desc">От идеи до прототипа — дни, а не месяцы. Тестируем гипотезы без долгих циклов.</p>
+    </div>
+    <div class="why-card reveal reveal-d2">
+      <div class="wc-icon">🏗️</div>
+      <h3 data-i18n="why.w4.title">Масштабируемость</h3>
+      <p data-i18n="why.w4.desc">Архитектура растёт с вашим бизнесом. Никакого «переписать с нуля» через полгода.</p>
+    </div>
+    <div class="why-card reveal reveal-d3">
+      <div class="wc-icon">🤝</div>
+      <h3 data-i18n="why.w5.title">Прозрачность</h3>
+      <p data-i18n="why.w5.desc">Чёткие сроки, регулярные отчёты. Вы всегда знаете статус проекта.</p>
+    </div>
+    <div class="why-card reveal reveal-d3">
+      <div class="wc-icon">∞</div>
+      <h3 data-i18n="why.w6.title">Не бросаю после запуска</h3>
+      <p data-i18n="why.w6.desc">Поддержка, доработки, оптимизация. Я рядом, чтобы продукт был в идеале.</p>
+    </div>
+    <div class="why-card reveal reveal-d4">
+      <div class="wc-icon">💰</div>
+      <h3 data-i18n="why.w7.title">Доступные цены</h3>
+      <p data-i18n="why.w7.desc">Сайты от 3 000 ₽. Честная цена за реальную ценность, без переплат.</p>
+    </div>
+    <div class="why-card reveal reveal-d4">
+      <div class="wc-icon">📞</div>
+      <h3 data-i18n="why.w8.title">Всегда на связи</h3>
+      <p data-i18n="why.w8.desc">Telegram, почта, телефон — отвечаю быстро. Никакого ожидания по несколько дней.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section id="process">
+  <div class="section-header reveal">
+    <span class="section-label reveal-d1" data-i18n="process.label">Процесс</span>
+    <h2 class="reveal-d2" data-i18n="process.title">Как проходит работа</h2>
+    <p class="section-subtitle reveal-d3" data-i18n="process.subtitle">Прозрачная система этапов, где каждый шаг приближает к результату</p>
+  </div>
+  <div class="process-timeline">
+    <div class="process-step reveal"><div class="ps-num">1</div><div class="ps-content"><h4 data-i18n="process.s1.title">Анализ задачи</h4><p data-i18n="process.s1.desc">Изучаю ваш бизнес, цели и аудиторию. Формирую чёткое ТЗ без лишней воды.</p></div></div>
+    <div class="process-step reveal reveal-d1"><div class="ps-num">2</div><div class="ps-content"><h4 data-i18n="process.s2.title">Концепция и архитектура</h4><p data-i18n="process.s2.desc">Проектирую структуру, выбираю стек, создаю прототип. Вы видите результат до старта разработки.</p></div></div>
+    <div class="process-step reveal reveal-d2"><div class="ps-num">3</div><div class="ps-content"><h4 data-i18n="process.s3.title">UX/UI Дизайн</h4><p data-i18n="process.s3.desc">Создаю эстетичный интерфейс, который решает задачи и конвертирует в действие.</p></div></div>
+    <div class="process-step reveal reveal-d3"><div class="ps-num">4</div><div class="ps-content"><h4 data-i18n="process.s4.title">Разработка</h4><p data-i18n="process.s4.desc">Пишу чистый код с регулярными демонстрациями. Вы в курсе каждого этапа.</p></div></div>
+    <div class="process-step reveal reveal-d4"><div class="ps-num">5</div><div class="ps-content"><h4 data-i18n="process.s5.title">Тестирование</h4><p data-i18n="process.s5.desc">Проверка на всех устройствах, оптимизация скорости, исправление багов до идеала.</p></div></div>
+    <div class="process-step reveal reveal-d5"><div class="ps-num">6</div><div class="ps-content"><h4 data-i18n="process.s6.title">Запуск и поддержка</h4><p data-i18n="process.s6.desc">Деплой, SEO, аналитика. Остаюсь на связи для доработок после запуска.</p></div></div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq">
+  <div class="section-header reveal">
+    <span class="section-label reveal-d1">FAQ</span>
+    <h2 class="reveal-d2" data-i18n="faq.title">Частые вопросы</h2>
+    <p class="section-subtitle reveal-d3" data-i18n="faq.subtitle">Отвечаю на то, что волнует перед началом работы</p>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item reveal"><div class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq.q1">Сколько стоит разработка сайта?</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-i18n="faq.a1">Стоимость зависит от сложности. Минималка — от 3 000 ₽ за простой лендинг. Сложные проекты обсуждаются индивидуально. После анализа задач называю точную цену и сроки.</div></div>
+    <div class="faq-item reveal reveal-d1"><div class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq.q2">Какие сроки разработки?</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-i18n="faq.a2">Могу быстро — от 1–3 дней для простого сайта. Сложные проекты 2–4 недели. MVP запускается за 1–2 недели. Сроки фиксируются в договорённостях.</div></div>
+    <div class="faq-item reveal reveal-d2"><div class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq.q3">Работаете удалённо?</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-i18n="faq.a3">Да, работаю полностью удалённо. Связь через Telegram, почту, телефон. Документация и отчёты онлайн.</div></div>
+    <div class="faq-item reveal reveal-d3"><div class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq.q4">Можно ли MVP перед полноценной разработкой?</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-i18n="faq.a4">Более того — рекомендую. MVP позволяет быстро проверить гипотезу, собрать обратную связь и сэкономить ресурсы. Дальше развиваем итерационно.</div></div>
+    <div class="faq-item reveal reveal-d4"><div class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq.q5">Какие технологии используете?</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-i18n="faq.a5">HTML/CSS/JS, React, Node.js, Python, AI/ML (OpenAI, LangChain), PostgreSQL, SQLite, Docker, Netlify. Стек подбираю под задачу.</div></div>
+    <div class="faq-item reveal reveal-d5"><div class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq.q6">Есть ли поддержка после запуска?</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-i18n="faq.a6">Первое время после запуска я на связи: исправляю баги, помогаю с вопросами. Дальнейшие доработки и новые фичи обсуждаются отдельно — вы платите только за конкретную работу, а не за «возможность позвонить».</div></div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="section-header reveal">
+    <span class="section-label reveal-d1" data-i18n="contact.label">Контакты</span>
+    <h2 class="reveal-d2" data-i18n="contact.title">Готовы обсудить проект?</h2>
+    <p class="section-subtitle reveal-d3" data-i18n="contact.subtitle">Напишите мне — отвечаю за 24 часа, готов выслушать любые идеи</p>
+  </div>
+  <div class="contact-card reveal">
+    <div class="contact-avatar">
+      <img src="photo_2026-05-11_12-23-49_backup.jpg" alt="Кирилл Рыбин" loading="lazy">
+    </div>
+    <div class="contact-name">Кирилл Рыбин</div>
+    <div class="contact-role" data-i18n="contact.role">Digital Architect / Full-stack Developer</div>
+    <div class="contact-status"><span class="dot"></span><span data-i18n="contact.status">Готов обсудить ваш проект</span></div>
+    <div class="contact-form">
+      <div class="form-row">
+        <input type="text" id="contactName" placeholder="Ваше имя" data-i18n="contact.namePlaceholder">
+        <input type="email" id="contactEmail" placeholder="Ваша почта" data-i18n="contact.emailPlaceholder">
+      </div>
+      <textarea id="tgMessage" rows="3" placeholder="Напишите, что хотите обсудить…" data-i18n="contact.msgPlaceholder"></textarea>
+      <button class="btn btn-primary" onclick="sendToTelegram()" data-i18n="contact.btn">Написать в Telegram →</button>
+    </div>
+    <div class="contact-links">
+      <a href="https://t.me/The_Dark_Tr1add" target="_blank" rel="noopener" class="contact-link">✈️ @The_Dark_Tr1add</a>
+      <a href="tel:+70680772069" class="contact-link">📞 +7 068 077-20-69</a>
+      <a href="mailto:rybinkg22@gmail.com" class="contact-link">✉️ rybinkg22@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Кирилл Рыбин — <span data-i18n="footer.tagline">превращаю идеи в готовые продукты</span></p>
+</footer>
+
+<script>
+const i18n={ru:{
+  'nav.logo':'Рыбин К.','nav.problems':'Задачи','nav.projects':'Проекты','nav.why':'Почему я','nav.process':'Процесс','nav.contact':'Контакты',
+  'hero.badge':'Готов заняться реализацией ваших идей','hero.title':'Превращаю <span class="gradient">идеи</span><br>в готовые digital-продукты',
+  'hero.desc':'Разрабатываю сайты, AI-решения и web-приложения с фокусом на ваш результат. Прозрачные сроки, чистая архитектура и поддержка после запуска.',
+  'hero.stat1':'проектов','hero.stat2':'клиентов довольны','hero.stat3':'года в разработке','hero.stat4':'интеграции',
+  'hero.cta1':'Обсудить проект','hero.cta2':'Смотреть проекты →','hero.scroll':'Листайте',
+  'problems.label':'Задачи','problems.title':'Какие задачи я решаю','problems.subtitle':'С какими проблемами ко мне приходят и как я их превращаю в результат',
+  'problems.p1.title':'Сайт не приносит заявки','problems.p1.sol':'Решение:','problems.p1.desc':'Проектирую интерфейсы с фокусом на конверсию. Анализирую поведение пользователей, внедряю CTA-стратегии — каждый элемент ведёт к цели.',
+  'problems.p2.title':'Бизнес тонет в рутине','problems.p2.sol':'Решение:','problems.p2.desc':'Автоматизирую процессы: чат-боты, AI-агенты, CRM-интеграции, умные воронки. Меньше рутины — больше продаж.',
+  'problems.p3.title':'Нужен MVP под запуск','problems.p3.sol':'Решение:','problems.p3.desc':'Быстро собираю работающий прототип. Чёткий скоуп, прозрачные сроки. От идеи до первого релиза — дни, не месяцы.',
+  'problems.p4.title':'Нужна AI-автоматизация','problems.p4.sol':'Решение:','problems.p4.desc':'Внедряю AI: GPT-интеграции, обработка данных, умный поиск, генерация контента. OpenAI API, LangChain, векторные БД.',
+  'problems.p5.title':'Сайт выглядит дёшево','problems.p5.sol':'Решение:','problems.p5.desc':'Создаю премиальный digital-имидж. Кастомный UI/UX, анимации, внимание к деталям. Сайт, который вызывает доверие.',
+  'problems.p6.title':'Разработка превращается в хаос','problems.p6.sol':'Решение:','problems.p6.desc':'Системный подход: архитектура → дизайн → разработка → тестирование. Прозрачные этапы, регулярные отчёты, никаких сюрпризов.',
+  'value.label':'Ценность','value.title':'Что вы получаете','value.subtitle':'Не просто код — готовый инструмент для роста вашего бизнеса',
+  'value.v1.title':'Premium UI/UX','value.v1.desc':'Интерфейсы, которые хочется показывать',
+  'value.v2.title':'Быстрая загрузка','value.v2.desc':'Оптимизированный код, 90+ PageSpeed',
+  'value.v3.title':'SEO-ready','value.v3.desc':'Вас найдут в поиске',
+  'value.v4.title':'AI-интеграции','value.v4.desc':'Умные фичи из коробки',
+  'value.v5.title':'Чистая архитектура','value.v5.desc':'Масштабируется без боли',
+  'value.v6.title':'Поддержка 24/7','value.v6.desc':'Всегда на связи после запуска',
+  'value.v7.title':'Mobile-first','value.v7.desc':'Идеально на любых устройствах',
+  'value.v8.title':'Прозрачная отчётность','value.v8.desc':'Регулярные апдейты, вы в курсе',
+  'stats.s1':'завершённых проектов','stats.s2':'довольных клиентов','stats.s3':'года в разработке','stats.s4':'удовольствие от результата',
+  'projects.label':'Портфолио','projects.title':'Избранные проекты','projects.subtitle':'Каждый проект — система, решающая конкретную бизнес-задачу',
+  'projects.p1.desc':'Гибридный пакет из 90+ навыков для AI-разработки. 8 агентов, 9 MCP-серверов, self-installing, Depth=1 guard. Архитектура enterprise-уровня.',
+  'projects.p2.name':'Квадрат Пифагора','projects.p2.desc':'Премиальный нумерологический калькулятор с психоматрицей. Кастомный UI/UX, glassmorphism, адаптивность, две темы. Чистый код без зависимостей.',
+  'projects.view':'Открыть проект →',
+  'why.label':'Преимущества','why.title':'Почему со мной работают','why.subtitle':'Не просто разработчик — партнёр, который думает о вашем бизнесе',
+  'why.w1.title':'Мышление архитектора','why.w1.desc':'Проектирую систему целиком, а не пишу «костыли». Каждая деталь работает на бизнес-результат.',
+  'why.w2.title':'AI-продуктовый подход','why.w2.desc':'Совмещаю дизайн, разработку и AI. Создаю продукты уровня целой команды.',
+  'why.w3.title':'Быстрый MVP','why.w3.desc':'От идеи до прототипа — дни, а не месяцы. Тестируем гипотезы без долгих циклов.',
+  'why.w4.title':'Масштабируемость','why.w4.desc':'Архитектура растёт с вашим бизнесом. Никакого «переписать с нуля» через полгода.',
+  'why.w5.title':'Прозрачность','why.w5.desc':'Чёткие сроки, регулярные отчёты. Вы всегда знаете статус проекта.',
+  'why.w6.title':'Не бросаю после запуска','why.w6.desc':'Поддержка, доработки, оптимизация. Я рядом, чтобы продукт был в идеале.',
+  'why.w7.title':'Доступные цены','why.w7.desc':'Сайты от 3 000 ₽. Честная цена за реальную ценность, без переплат.',
+  'why.w8.title':'Всегда на связи','why.w8.desc':'Telegram, почта, телефон — отвечаю быстро. Никакого ожидания по несколько дней.',
+  'process.label':'Процесс','process.title':'Как проходит работа','process.subtitle':'Прозрачная система этапов, где каждый шаг приближает к результату',
+  'process.s1.title':'Анализ задачи','process.s1.desc':'Изучаю ваш бизнес, цели и аудиторию. Формирую чёткое ТЗ без лишней воды.',
+  'process.s2.title':'Концепция и архитектура','process.s2.desc':'Проектирую структуру, выбираю стек, создаю прототип. Вы видите результат до старта разработки.',
+  'process.s3.title':'UX/UI Дизайн','process.s3.desc':'Создаю эстетичный интерфейс, который решает задачи и конвертирует в действие.',
+  'process.s4.title':'Разработка','process.s4.desc':'Пишу чистый код с регулярными демонстрациями. Вы в курсе каждого этапа.',
+  'process.s5.title':'Тестирование','process.s5.desc':'Проверка на всех устройствах, оптимизация скорости, исправление багов до идеала.',
+  'process.s6.title':'Запуск и поддержка','process.s6.desc':'Деплой, SEO, аналитика. Остаюсь на связи для доработок после запуска.',
+  'faq.title':'Частые вопросы','faq.subtitle':'Отвечаю на то, что волнует перед началом работы',
+  'faq.q1':'Сколько стоит разработка сайта?','faq.a1':'Стоимость зависит от сложности. Минималка — от 3 000 ₽ за простой лендинг. Сложные проекты обсуждаются индивидуально. После анализа задач называю точную цену и сроки.',
+  'faq.q2':'Какие сроки разработки?','faq.a2':'Могу быстро — от 1–3 дней для простого сайта. Сложные проекты 2–4 недели. MVP запускается за 1–2 недели. Сроки фиксируются в договорённостях.',
+  'faq.q3':'Работаете удалённо?','faq.a3':'Да, работаю полностью удалённо. Связь через Telegram, почту, телефон. Документация и отчёты онлайн.',
+  'faq.q4':'Можно ли MVP перед полноценной разработкой?','faq.a4':'Более того — рекомендую. MVP позволяет быстро проверить гипотезу, собрать обратную связь и сэкономить ресурсы. Дальше развиваем итерационно.',
+  'faq.q5':'Какие технологии используете?','faq.a5':'HTML/CSS/JS, React, Node.js, Python, AI/ML (OpenAI, LangChain), PostgreSQL, SQLite, Docker, Netlify. Стек подбираю под задачу.',
+  'faq.q6':'Есть ли поддержка после запуска?','faq.a6':'Первое время после запуска я на связи: исправляю баги, помогаю с вопросами. Дальнейшие доработки и новые фичи обсуждаются отдельно — вы платите только за конкретную работу, а не за «возможность позвонить».',
+  'contact.label':'Контакты','contact.title':'Готовы обсудить проект?','contact.subtitle':'Напишите мне — отвечаю за 24 часа, готов выслушать любые идеи',
+  'contact.role':'Digital Architect / Full-stack Developer','contact.status':'Готов обсудить ваш проект',
+  'contact.namePlaceholder':'Ваше имя','contact.emailPlaceholder':'Ваша почта','contact.msgPlaceholder':'Напишите, что хотите обсудить…',
+  'contact.btn':'Написать в Telegram →',
+  'hero.trust1':'Современные технологии: React, AI, Node.js','hero.trust2':'MVP за 1–2 недели','hero.trust3':'Поддержка после запуска',
+  'footer.tagline':'превращаю идеи в готовые продукты'
+},en:{
+  'nav.logo':'Rybin K.','nav.problems':'Problems','nav.projects':'Projects','nav.why':'Why Me','nav.process':'Process','nav.contact':'Contact',
+  'hero.badge':'Ready to bring your ideas to life','hero.title':'Turning <span class="gradient">ideas</span><br>into ready digital products',
+  'hero.desc':'I build websites, AI solutions and web apps focused on your results. Clear deadlines, clean architecture and post-launch support.',
+  'hero.stat1':'projects done','hero.stat2':'clients satisfied','hero.stat3':'years building','hero.stat4':'integrations',
+  'hero.cta1':'Discuss project','hero.cta2':'View projects →','hero.scroll':'Scroll down',
+  'problems.label':'Problems','problems.title':'Problems I solve','problems.subtitle':'What challenges clients bring and how I turn them into results',
+  'problems.p1.title':'Website brings no leads','problems.p1.sol':'Solution:','problems.p1.desc':'Conversion-focused interfaces. User behavior analysis, CTA strategies — every element drives action.',
+  'problems.p2.title':'Business drowning in routine','problems.p2.sol':'Solution:','problems.p2.desc':'Process automation: chatbots, AI agents, CRM integrations, smart funnels. Less routine, more sales.',
+  'problems.p3.title':'Need an MVP','problems.p3.sol':'Solution:','problems.p3.desc':'Fast working prototypes. Clear scope, transparent deadlines. From idea to first release in days.',
+  'problems.p4.title':'Need AI automation','problems.p4.sol':'Solution:','problems.p4.desc':'AI integration: GPT, data processing, smart search, content generation. OpenAI API, LangChain, vector DBs.',
+  'problems.p5.title':'Website looks cheap','problems.p5.sol':'Solution:','problems.p5.desc':'Premium digital image. Custom UI/UX, animations, attention to detail. A website that builds trust.',
+  'problems.p6.title':'Development is chaos','problems.p6.sol':'Solution:','problems.p6.desc':'Systematic approach: architecture → design → development → testing. Clear stages, no surprises.',
+  'value.label':'Value','value.title':'What you get','value.subtitle':'Not just code — a ready tool for your business growth',
+  'value.v1.title':'Premium UI/UX','value.v1.desc':'Interfaces worth showing off',
+  'value.v2.title':'Fast loading','value.v2.desc':'Optimized code, 90+ PageSpeed',
+  'value.v3.title':'SEO-ready','value.v3.desc':'Found in search',
+  'value.v4.title':'AI integrations','value.v4.desc':'Smart features out of the box',
+  'value.v5.title':'Clean architecture','value.v5.desc':'Scales without pain',
+  'value.v6.title':'24/7 support','value.v6.desc':'Always available post-launch',
+  'value.v7.title':'Mobile-first','value.v7.desc':'Perfect on any device',
+  'value.v8.title':'Transparent reporting','value.v8.desc':'Regular updates, you\'re in the loop',
+  'stats.s1':'projects completed','stats.s2':'happy clients','stats.s3':'years building','stats.s4':'enjoyment of results',
+  'projects.label':'Portfolio','projects.title':'Featured projects','projects.subtitle':'Each project solves a specific business challenge',
+  'projects.p1.desc':'A hybrid pack of 90+ skills for AI development. 8 agents, 9 MCP servers, self-installing, Depth=1 guard. Enterprise-grade architecture.',
+  'projects.p2.name':'Pythagorean Square','projects.p2.desc':'Premium numerology calculator. Custom UI/UX, glassmorphism, adaptive, two themes. Vanilla JS, zero dependencies.',
+  'projects.view':'Open project →',
+  'why.label':'Why me','why.title':'Why people work with me','why.subtitle':'Not just a developer — a partner who thinks about your business',
+  'why.w1.title':'Architect mindset','why.w1.desc':'I design complete systems, not write crutches. Every detail serves the business result.',
+  'why.w2.title':'AI product approach','why.w2.desc':'Combining design, development and AI. Products indistinguishable from a full team\'s work.',
+  'why.w3.title':'Fast MVP','why.w3.desc':'From idea to prototype in days. Test hypotheses without long cycles.',
+  'why.w4.title':'Scalability','why.w4.desc':'Architecture that grows with you. No «rewrite everything» in six months.',
+  'why.w5.title':'Transparency','why.w5.desc':'Clear deadlines, regular reports. You always know the status.',
+  'why.w6.title':'I stay after launch','why.w6.desc':'Support, improvements, optimization. I keep your product in perfect shape.',
+  'why.w7.title':'Affordable pricing','why.w7.desc':'Sites from ~$35. Fair price for real value, no overpaying.',
+  'why.w8.title':'Always available','why.w8.desc':'Telegram, email, phone — fast replies. No waiting for days.',
+  'process.label':'Process','process.title':'How it works','process.subtitle':'A transparent system where every step brings you closer to the result',
+  'process.s1.title':'Task analysis','process.s1.desc':'Dive into your business, goals and audience. Clear specification without fluff.',
+  'process.s2.title':'Concept & architecture','process.s2.desc':'Structure, tech stack, prototype. You see results before development starts.',
+  'process.s3.title':'UX/UI Design','process.s3.desc':'Beautiful, functional interface that solves problems and drives action.',
+  'process.s4.title':'Development','process.s4.desc':'Clean code with regular demos. You\'re in the loop at every stage.',
+  'process.s5.title':'Testing','process.s5.desc':'Cross-device testing, speed optimization, polishing to perfection.',
+  'process.s6.title':'Launch & support','process.s6.desc':'Deploy, SEO, analytics. I stay available post-launch.',
+  'faq.title':'FAQ','faq.subtitle':'Answers to what matters before starting',
+  'faq.q1':'How much does a website cost?','faq.a1':'Depends on complexity. From ~$35 for a simple landing page. Complex projects are discussed individually. I give exact pricing after analysis.',
+  'faq.q2':'What are the timelines?','faq.a2':'Fast turnaround: 1–3 days for simple sites. Complex projects 2–4 weeks. MVP in 1–2 weeks.',
+  'faq.q3':'Do you work remotely?','faq.a3':'Yes, fully remote. Communication via Telegram, email, phone.',
+  'faq.q4':'Can I get an MVP first?','faq.a4':'I recommend it. MVP validates the idea, gathers feedback, saves resources. Iterate from there.',
+  'faq.q5':'What technologies do you use?','faq.a5':'HTML/CSS/JS, React, Node.js, Python, AI/ML (OpenAI, LangChain), PostgreSQL, SQLite, Docker, Netlify.',
+  'faq.q6':'Is post-launch support available?','faq.a6':'Right after launch I\'m available: bug fixes, questions. Further improvements and new features are discussed separately — you pay only for actual work, not for the "ability to call".',
+  'contact.label':'Contact','contact.title':'Ready to discuss your project?','contact.subtitle':'Write me — I reply within 24 hours, ready to hear any ideas',
+  'contact.role':'Digital Architect / Full-stack Developer','contact.status':'Ready to discuss your project',
+  'contact.namePlaceholder':'Your name','contact.emailPlaceholder':'Your email','contact.msgPlaceholder':'Write what you\'d like to discuss…',
+  'contact.btn':'Send via Telegram →',
+  'hero.trust1':'Modern tech stack: React, AI, Node.js','hero.trust2':'MVP in 1-2 weeks','hero.trust3':'Post-launch support',
+  'footer.tagline':'turning ideas into ready products'
+}};
+
+function applyLang(lang){
+  document.documentElement.setAttribute('data-lang',lang);
+  document.getElementById('langToggle').textContent=lang.toUpperCase();
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const key=el.dataset.i18n;
+    if(i18n[lang][key]) el.innerHTML=i18n[lang][key];
+  });
+  document.querySelectorAll('input[data-i18n], textarea[data-i18n]').forEach(el=>{
+    const key=el.dataset.i18n;
+    if(i18n[lang][key]) el.placeholder=i18n[lang][key];
+  });
+  localStorage.setItem('lang',lang);
+}
+function toggleLang(){const cur=document.documentElement.getAttribute('data-lang');applyLang(cur==='ru'?'en':'ru')}
+
+function applyTheme(theme){
+  document.documentElement.setAttribute('data-theme',theme);
+  document.getElementById('themeToggle').textContent=theme==='dark'?'🌙':'☀️';
+  localStorage.setItem('theme',theme);
+}
+function toggleTheme(){const cur=document.documentElement.getAttribute('data-theme');applyTheme(cur==='dark'?'light':'dark')}
+
+/* PARTICLES — 3-LAYER DEPTH SYSTEM (CSS-variable-driven) */
+(function(){
+  const rm=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const c=document.getElementById('particles-canvas');if(!c||rm)return;
+  const ctx=c.getContext('2d');let p=[],w,h,mx=-9999,my=-9999;
+  const mb=window.innerWidth<768;
+  const s=getComputedStyle(document.documentElement);
+  const gc=(v)=>s.getPropertyValue(v).trim();
+  const c1=gc('--particle-color-1')||'108,92,231';
+  const c2=gc('--particle-color-2')||'168,85,247';
+  const c3=gc('--particle-color-3')||'139,92,246';
+  const c4=gc('--particle-color-4')||'192,132,252';
+  const c5=c1;
+
+  function resize(){w=c.width=window.innerWidth;h=c.height=window.innerHeight}
+  window.addEventListener('resize',resize);resize();
+  document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});
+  document.addEventListener('touchmove',e=>{const t=e.touches[0];if(t){mx=t.clientX;my=t.clientY}},{passive:true});
+  document.addEventListener('touchend',()=>{mx=-9999;my=-9999},{passive:true});
+
+  /* LAYER 1: Background starfield (many tiny dots, slow, no connections) */
+  class BgStar{
+    constructor(){
+      this.x=Math.random()*w;this.y=Math.random()*h;
+      this.s=.4+Math.random()*1;
+      this.a=.08+Math.random()*.18;
+      this.vx=(Math.random()-.5)*.01;this.vy=(Math.random()-.5)*.01;
+    }
+    update(t){
+      this.x+=this.vx;this.y+=this.vy;
+      if(this.x<-10)this.x=w+10;if(this.x>w+10)this.x=-10;
+      if(this.y<-10)this.y=h+10;if(this.y>h+10)this.y=-10;
+    }
+    draw(){
+      ctx.beginPath();ctx.arc(this.x,this.y,this.s,0,Math.PI*2);
+      ctx.fillStyle=`rgba(${c1},${Math.max(0.03,this.a)})`;
+      ctx.fill();
+    }
+  }
+
+  /* LAYER 2: Midground particles (moderate, connected) */
+  class MdPt{
+    constructor(){
+      this.x=Math.random()*w;this.y=Math.random()*h;
+      this.s=.8+Math.random()*1.5;
+      this.a=.15+Math.random()*.25;
+      this.vx=(Math.random()-.5)*(mb?.03:.05);this.vy=(Math.random()-.5)*(mb?.03:.05);
+      const clr=[c1,c2,c3,c4,c5];this.cl=clr[Math.floor(Math.random()*clr.length)];
+      this.glow=Math.random()>.55;
+    }
+    update(t){
+      const dx=mx-this.x,dy=my-this.y,di=Math.sqrt(dx*dx+dy*dy);
+      if(di<(mb?60:200)){const f=(1-di/(mb?60:200))*.003;this.vx+=(dx/di)*f;this.vy+=(dy/di)*f}
+      this.x+=this.vx;this.y+=this.vy;this.vx*=.99;this.vy*=.99;
+      if(this.x<-20)this.x=w+20;if(this.x>w+20)this.x=-20;
+      if(this.y<-20)this.y=h+20;if(this.y>h+20)this.y=-20;
+      this.dirty=di<(mb?60:200);
+    }
+    draw(){
+      ctx.beginPath();ctx.arc(this.x,this.y,this.s,0,Math.PI*2);
+      ctx.fillStyle=`rgba(${this.cl},${Math.max(0,this.a)})`;ctx.fill();
+      if(this.glow){ctx.beginPath();ctx.arc(this.x,this.y,this.s*7,0,Math.PI*2);ctx.fillStyle=`rgba(${this.cl},${Math.max(0,this.a*.12)})`;ctx.fill()}
+    }
+  }
+
+  /* LAYER 3: Foreground interactive particles (few, large, strong glow) */
+  class FgPt{
+    constructor(){
+      this.x=Math.random()*w;this.y=Math.random()*h;
+      this.s=2+Math.random()*3;
+      this.a=.25+Math.random()*.35;
+      this.vx=(Math.random()-.5)*(mb?.05:.1);this.vy=(Math.random()-.5)*(mb?.05:.1);
+      this.cl=c2;this.oscSp=.001+Math.random()*.004;this.oscAmp=.3+Math.random()*.5;this.ph=Math.random()*Math.PI*2;
+    }
+    update(t){
+      const dx=mx-this.x,dy=my-this.y,di=Math.sqrt(dx*dx+dy*dy);
+      if(di<(mb?120:350)){const f=(1-di/(mb?120:350))*.006;this.vx+=(dx/di)*f;this.vy+=(dy/di)*f}
+      this.x+=this.vx+Math.sin(t*this.oscSp+this.ph)*this.oscAmp*.008;
+      this.y+=this.vy+Math.cos(t*this.oscSp+this.ph)*this.oscAmp*.008;
+      this.vx*=.97;this.vy*=.97;
+      if(this.x<-30)this.x=w+30;if(this.x>w+30)this.x=-30;
+      if(this.y<-30)this.y=h+30;if(this.y>h+30)this.y=-30;
+    }
+    draw(){
+      ctx.beginPath();ctx.arc(this.x,this.y,this.s,0,Math.PI*2);
+      ctx.fillStyle=`rgba(${this.cl},${Math.max(0,this.a)})`;ctx.fill();
+      ctx.beginPath();ctx.arc(this.x,this.y,this.s*8,0,Math.PI*2);
+      ctx.fillStyle=`rgba(${this.cl},${Math.max(0,this.a*.12)})`;ctx.fill();
+      ctx.beginPath();ctx.arc(this.x,this.y,this.s*20,0,Math.PI*2);
+      ctx.fillStyle=`rgba(${this.cl},${Math.max(0,this.a*.04)})`;ctx.fill();
+    }
+  }
+
+  /* INIT */
+  const stars=[];
+  for(let i=0;i<(mb?100:250);i++)stars.push(new BgStar());
+  const mids=[];
+  for(let i=0;i<(mb?50:140);i++)mids.push(new MdPt());
+  const fgs=[];
+  for(let i=0;i<(mb?10:30);i++)fgs.push(new FgPt());
+
+  let mouseTarget={x:mx,y:my};
+
+  function anim(t){
+    ctx.clearRect(0,0,w,h);
+
+    /* Layer 3 connections (dense, close) */
+    const cd3=mb?30:65;
+    for(let i=0;i<fgs.length;i++)for(let j=i+1;j<fgs.length;j++){
+      const dx=fgs[i].x-fgs[j].x,dy=fgs[i].y-fgs[j].y,di=Math.sqrt(dx*dx+dy*dy);
+      if(di<cd3){ctx.beginPath();ctx.moveTo(fgs[i].x,fgs[i].y);ctx.lineTo(fgs[j].x,fgs[j].y);ctx.strokeStyle=`rgba(168,85,247,${(1-di/cd3)*.08})`;ctx.lineWidth=.6;ctx.stroke()}
+    }
+
+    /* Layer 2 connections (wider, fainter) */
+    const cd2=mb?45:100;
+    for(let i=0;i<mids.length;i++)for(let j=i+1;j<mids.length;j++){
+      const dx=mids[i].x-mids[j].x,dy=mids[i].y-mids[j].y,di=Math.sqrt(dx*dx+dy*dy);
+      if(di<cd2){ctx.beginPath();ctx.moveTo(mids[i].x,mids[i].y);ctx.lineTo(mids[j].x,mids[j].y);ctx.strokeStyle=`rgba(108,92,231,${(1-di/cd2)*(mb?.01:.02)})`;ctx.lineWidth=.3;ctx.stroke()}
+    }
+
+    /* Cross-layer connections (foreground to midground) */
+    for(const f of fgs)for(const m of mids){
+      const dx=f.x-m.x,dy=f.y-m.y,di=Math.sqrt(dx*dx+dy*dy);
+      if(di<(mb?60:130)){ctx.beginPath();ctx.moveTo(f.x,f.y);ctx.lineTo(m.x,m.y);ctx.strokeStyle=`rgba(168,85,247,${(1-di/(mb?60:130))*.01})`;ctx.lineWidth=.2;ctx.stroke()}
+    }
+
+    for(const s of stars){s.update(t);s.draw()}
+    for(const m of mids){m.update(t);m.draw()}
+    for(const f of fgs){f.update(t);f.draw(t)}
+
+    requestAnimationFrame(anim)
+  }
+  requestAnimationFrame(anim)
+})();
+
+/* CURSOR */
+(function(){
+  const g=document.getElementById('cursor-glow');if(!g||window.matchMedia('(hover:none)').matches)return;
+  let mx=-500,my=-500,cx=0,cy=0;
+  document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});
+  document.querySelectorAll('a,button,.btn,.prob-card,.val-card,.why-card,.proj-card,.faq-q,.process-step,.contact-link').forEach(el=>{
+    el.addEventListener('mouseenter',()=>g.classList.add('hover'));
+    el.addEventListener('mouseleave',()=>g.classList.remove('hover'));
+  });
+  function a(){cx+=(mx-cx)*.08;cy+=(my-cy)*.08;g.style.left=cx+'px';g.style.top=cy+'px';requestAnimationFrame(a)}
+  requestAnimationFrame(a)
+})();
+
+/* NAV SCROLL */
+window.addEventListener('scroll',()=>{document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>40)},{passive:true});
+
+/* MOBILE NAV */
+(function(){
+  const t=document.getElementById('navToggle'),c=document.getElementById('navCenter'),o=document.getElementById('navOverlay');
+  const l=document.querySelectorAll('.nav-link');
+  function op(){c.classList.add('open');o.classList.add('open');t.classList.add('active');document.body.style.overflow='hidden'}
+  function cl(){c.classList.remove('open');o.classList.remove('open');t.classList.remove('active');document.body.style.overflow=''}
+  t.addEventListener('click',()=>{c.classList.contains('open')?cl():op()});
+  o.addEventListener('click',cl);l.forEach(a=>a.addEventListener('click',cl));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&c.classList.contains('open'))cl()})
+})();
+
+/* REVEAL */
+const rv=new IntersectionObserver(e=>{e.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')})},{threshold:.05,rootMargin:'0px 0px -20px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>rv.observe(el));
+document.querySelectorAll('.reveal-scale').forEach(el=>rv.observe(el));
+
+/* STATS COUNT-UP */
+(function(){
+  const nums=document.querySelectorAll('.stat-num');
+  const obs=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        const el=e.target;
+        const txt=el.textContent;
+        const num=parseInt(txt);
+        if(!isNaN(num)&&num>0){
+          let cur=0;
+          const step=Math.max(1,Math.floor(num/40));
+          const id=setInterval(()=>{cur+=step;if(cur>=num){cur=num;clearInterval(id)}el.textContent=txt.replace(/\d+/,cur)},30);
+        }
+        obs.unobserve(el);
+      }
+    });
+  },{threshold:.5});
+  nums.forEach(n=>obs.observe(n));
+})();
+
+/* SMOOTH ANCHORS */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();const id=a.getAttribute('href');if(id==='#')return;const t=document.querySelector(id);if(t){window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY-80,behavior:'smooth'})}})});
+
+/* FAQ */
+function toggleFaq(el){const i=el.closest('.faq-item'),a=i.classList.contains('active');document.querySelectorAll('.faq-item').forEach(x=>x.classList.remove('active'));if(!a)i.classList.add('active')}
+
+/* TELEGRAM */
+function sendToTelegram(){
+  const name=document.getElementById('contactName').value.trim();
+  const email=document.getElementById('contactEmail').value.trim();
+  const msg=document.getElementById('tgMessage').value.trim();
+  let text='Здравствуйте!';
+  if(name)text+=' Меня зовут '+name;
+  if(email)text+=', моя почта: '+email;
+  if(msg)text+='. Я по поводу: '+msg;
+  if(!name&&!email&&!msg)text='Здравствуйте! Меня заинтересовало ваше портфолио, хочу обсудить проект.';
+  window.open('https://t.me/The_Dark_Tr1add?text='+encodeURIComponent(text),'_blank');
+}
+
+/* INIT */
+(function(){
+  const sl=localStorage.getItem('lang')||'ru',st=localStorage.getItem('theme')||'dark';
+  applyLang(sl);applyTheme(st);
+  document.getElementById('langToggle').addEventListener('click',toggleLang);
+  document.getElementById('themeToggle').addEventListener('click',toggleTheme);
+})();
+</script>
+</body>
+</html>
